@@ -1,10 +1,9 @@
 const age = 27;
 
 function print() {
-    console.log(age)
+    console.log(age);
 }
-
-module.exports = {
+export default {
     age,
-    print
-}
+    print,
+};
